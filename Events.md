@@ -674,8 +674,8 @@ Username has gifted a subscription to a user on a channel.
 **Parameters:**
 
 - ``channel``: _String_ - Channel name
-- ``username``: _String_ - Gifter name
-- ``recipient``: _String_ - Giftee name
+- ``username``: _String_ - Gifter username
+- ``recipient``: _String_ - Giftee username
 - ``method``: _Object_ - Methods and plan used to subscribe
 - ``userstate``: _Object_ - Userstate
 
@@ -685,6 +685,10 @@ client.on("subgift", function (channel, username, recipient, method, userstate) 
 });
 ~~~
 
+More information with the userstate :
+- ``userstate['user-id']``: Gifter Id
+- ``userstate['msg-param-recipient-id']``: Recipient Id
+- ``userstate['msg-param-recipient-display-name']``: Recipient Display Name
 
 ## Subscription
 

@@ -32,6 +32,7 @@ Some events will only be fired if you are logged in. If you are not familiar wit
 - [Roomstate](#roomstate) - The current state of the channel.
 - [Serverchange](#serverchange) - Channel is no longer located on this cluster.
 - [Slowmode](#slowmode) - Gives you the current state of the channel.
+- [Subgift](#subgift) - Username has [gifted](https://blog.twitch.tv/subscriptionsbeta-4f7535749f2c) a subscription to user
 - [Subscribers](#subscribers) - Channel enabled or disabled subscribers-only mode.
 - [Subscription](#subscription) - Username has subscribed to a channel.
 - [Timeout](#timeout) - Username has been timed out on a channel.
@@ -665,6 +666,25 @@ client.on("subscribers", function (channel, enabled) {
     // Do your stuff.
 });
 ~~~
+
+## Subgift
+
+Username has gifted a subscription to a user on a channel.
+
+**Parameters:**
+
+- ``channel``: _String_ - Channel name
+- ``username``: _String_ - Gifter name
+- ``recipient``: _String_ - Giftee name
+- ``method``: _Object_ - Methods and plan used to subscribe
+- ``userstate``: _Object_ - Userstate
+
+~~~ javascript
+client.on("subgift", function (channel, username, recipient, method, userstate) {
+    // Do your stuff.
+});
+~~~
+
 
 ## Subscription
 

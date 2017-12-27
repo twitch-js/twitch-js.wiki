@@ -1,5 +1,3 @@
-# Events
-
 Some events will only be fired if you are logged in. If you are not familiar with event listeners, please [read this](https://nodejs.org/api/events.html).
 
 ## Contents
@@ -32,7 +30,7 @@ Some events will only be fired if you are logged in. If you are not familiar wit
 - [Roomstate](#roomstate) - The current state of the channel.
 - [Serverchange](#serverchange) - Channel is no longer located on this cluster.
 - [Slowmode](#slowmode) - Gives you the current state of the channel.
-- [Subgift](#subgift) - Username has [gifted](https://blog.twitch.tv/subscriptionsbeta-4f7535749f2c) a subscription to user
+- [Subgift](#subgift) - Username has [gifted](https://blog.twitch.tv/subscriptionsbeta-4f7535749f2c) a subscription to a user on the channel.
 - [Subscribers](#subscribers) - Channel enabled or disabled subscribers-only mode.
 - [Subscription](#subscription) - Username has subscribed to a channel.
 - [Timeout](#timeout) - Username has been timed out on a channel.
@@ -624,7 +622,7 @@ According to Twitch, the state object is always subject to change.
 
 ## Serverchange
 
-Channel is no longer located on this cluster. [Read more](https://www.tmijs.org/forums/index.php?/topic/39-channel-specific-chat-server-clusters/)
+Channel is no longer located on this cluster.
 
 **Parameters:**
 
@@ -685,7 +683,7 @@ client.on("subgift", function (channel, username, recipient, method, userstate) 
 });
 ~~~
 
-More information with the userstate :
+Note: more information is available with the userstate :
 - ``userstate['user-id']``: Gifter Id
 - ``userstate['msg-param-recipient-id']``: Recipient Id
 - ``userstate['msg-param-recipient-display-name']``: Recipient Display Name

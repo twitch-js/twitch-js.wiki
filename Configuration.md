@@ -4,7 +4,7 @@ Each and every option listed below is optional. Running tmi.js without options w
 
 ``options``: (_Optional_)
 
-- ``clientId``: _String_ - Used to identify your [application](https://www.twitch.tv/settings/connections) to the API (Default: ``null``)
+- ``clientId``: _String_ - Used to identify your [application](https://dev.twitch.tv/dashboard/apps) to the API (Default: ``null``)
 - ``debug``: _Boolean_ - Show debug messages in console (Default: ``false``)
 
 ``connection``: (_Optional_)
@@ -66,11 +66,14 @@ client.connect();
         <!--[IF IE]><!-->
         <script src="https://cdn.polyfill.io/v2/polyfill.min.js"></script>
         <!--<![endif]-->
-        <script src="//cdn.tmijs.org/js/latest/1.x/tmi.min.js"></script>
+        <script src="/js/tmi.min.js"></script>
         <script src="example.js"></script>
 	</body>
 </html>
 ~~~
+
+_Note: the minify file can be found in the dist folder._
+
 **example.js**
 
 ~~~ javascript

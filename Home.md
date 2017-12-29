@@ -1,5 +1,3 @@
-# TwitchJS
-
 [![Travis branch](https://img.shields.io/travis/marcandrews/twitch-js/master.svg)](https://travis-ci.org/marcandrews/twitch-js)
 [![npm](https://img.shields.io/npm/v/twitch-js.svg)](https://www.npmjs.com/package/twitch-js)
 [![npm](https://img.shields.io/npm/dw/twitch-js.svg)](https://www.npmjs.com/package/twitch-js)

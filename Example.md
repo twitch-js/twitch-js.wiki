@@ -19,7 +19,7 @@ const TwitchJS = require('twitch-js');
 ```
 
 ### Configuration
-1. Setup the client with your configuration (more details [here](https://github.com/marcandrews/twitch-js/wiki/Configuration)) :
+Setup the client with your configuration (more details [here](https://github.com/marcandrews/twitch-js/wiki/Configuration)) :
 ```js
 var options = {
   channels: ["#isak_"],

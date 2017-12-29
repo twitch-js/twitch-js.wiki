@@ -33,7 +33,7 @@ Each and every option listed below is optional. Running tmi.js without options w
 ### Node
 
 ~~~ javascript
-var tmi = require("tmi.js");
+const TwitchJS = require("twitch-js");
 
 var options = {
     options: {
@@ -49,7 +49,7 @@ var options = {
     channels: ["#schmoopiie"]
 };
 
-var client = new tmi.client(options);
+var client = new TwitchJS.client(options);
 
 // Connect the client to the server..
 client.connect();

@@ -44,8 +44,6 @@ If you are not using a module bundler, precompiled builds are available in the [
     </script>
     ```
 
-For more information, please see the original [`tmi.js` documentation](https://docs.tmijs.org/).
-
 
 ## Special thanks
 

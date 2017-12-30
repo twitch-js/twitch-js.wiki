@@ -68,7 +68,7 @@ To see this code in action, see this [Codesandbox](https://codesandbox.io/s/z24j
 
     const client = new TwitchJS.client(options);
 
-    // Add chat event listener that will respond to every chat message with:
+    // Add chat event listener that will respond to "!command" messages with:
     // "Hello world!".
     client.on('chat', (channel, userstate, message, self) => {
       console

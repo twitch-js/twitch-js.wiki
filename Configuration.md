@@ -1,6 +1,4 @@
-# Configuration
-
-Each and every option listed below is optional. Running tmi.js without options will result as an anonymous connection to Twitch and you will have to join the channels manually.
+Each and every option listed below is optional. Running TwitchJS without options will result as an anonymous connection to Twitch and you will have to join the channels manually.
 
 ``options``: (_Optional_)
 
@@ -28,71 +26,4 @@ Each and every option listed below is optional. Running tmi.js without options w
 
 ``logger``: _Object_ - Custom logger with the methods ``info``, ``warn``, and ``error``
 
-## Examples
-
-### Node
-
-~~~ javascript
-const TwitchJS = require("twitch-js");
-
-var options = {
-    options: {
-        debug: true
-    },
-    connection: {
-        reconnect: true
-    },
-    identity: {
-        username: "Schmoopiie",
-        password: "oauth:a29b68aede41e25179a66c5978b21437"
-    },
-    channels: ["#schmoopiie"]
-};
-
-var client = new TwitchJS.client(options);
-
-// Connect the client to the server..
-client.connect();
-~~~
-
-### Browser
-**index.html**
-
-~~~ html
-<!DOCTYPE html>
-<html lang="en">
-	<head></head>
-	<body>
-        <!--[IF IE]><!-->
-        <script src="https://cdn.polyfill.io/v2/polyfill.min.js"></script>
-        <!--<![endif]-->
-        <script src="/js/tmi.min.js"></script>
-        <script src="example.js"></script>
-	</body>
-</html>
-~~~
-
-_Note: the minify file can be found in the dist folder._
-
-**example.js**
-
-~~~ javascript
-var options = {
-    options: {
-        debug: true
-    },
-    connection: {
-        reconnect: true,
-    },
-    identity: {
-        username: "Schmoopiie",
-        password: "oauth:a29b68aede41e25179a66c5978b21437"
-    },
-    channels: ["#schmoopiie"]
-};
-
-var client = new tmi.client(options);
-
-// Connect the client to the server..
-client.connect();
-~~~
+For more information, see the [Examples](https://github.com/marcandrews/twitch-js/wiki/Examples) section of the [Wiki](https://github.com/marcandrews/twitch-js/wiki).

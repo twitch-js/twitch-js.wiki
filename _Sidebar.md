@@ -7,3 +7,4 @@
     1. [Events](https://github.com/marcandrews/twitch-js/wiki/Events)
     1. [Methods](https://github.com/marcandrews/twitch-js/wiki/Functions)
 1.  [**API**](https://github.com/marcandrews/twitch-js/wiki/Twitch-API)
+1.  [**Useful functions**](https://github.com/marcandrews/twitch-js/wiki/Useful-functions)

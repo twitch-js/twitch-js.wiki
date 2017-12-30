@@ -1,8 +1,8 @@
 Welcome to the **TwitchJS Wiki**.
 
-### Getting started
+## Getting started
 
-#### CommonJS
+### CommonJS
 If you are using a module bundler, such [Webpack](https://webpack.js.org/), [Browserify](http://browserify.org/), or a in a Node environment:
 1.  Add TwitchJS to your project:
     ```bash
@@ -17,7 +17,7 @@ If you are using a module bundler, such [Webpack](https://webpack.js.org/), [Bro
     var twitch = require('twitch-js');
     ```
 
-#### UMD
+### UMD
 If you are not using a module bundler, precompiled builds are available in the [`dist` folder](https://unpkg.com/twitch-js/dist/):
 1.  Include a script tag in your HTML:
     ```html
@@ -30,5 +30,5 @@ If you are not using a module bundler, precompiled builds are available in the [
     </script>
     ```
 
-### More information
+## More information
 For more information, please see the [Examples](https://github.com/marcandrews/twitch-js/wiki/Examples) section of the [Wiki](https://github.com/marcandrews/twitch-js/wiki).

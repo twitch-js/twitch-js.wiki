@@ -1,7 +1,5 @@
 ## Parsing messages and emotes
 
-_Thanks [@AlcaDesign](https://github.com/AlcaDesign) for this function, [more info here](https://github.com/tmijs/tmi.js/issues/11#issuecomment-116459845)._
-
 ```js
 function formatEmotes(text, emotes) {
   var splitText = text.split('');
@@ -29,3 +27,4 @@ var message = 'OpieOP haha Kappa lel';
 var emotes = {356:['0-5'],25:['12-16']};
 var messageWithEmotes = formatEmotes(message, emotes);
 ```
+_Thanks [@AlcaDesign](https://github.com/AlcaDesign) for this function; more info can be found [here](https://github.com/tmijs/tmi.js/issues/11#issuecomment-116459845)._

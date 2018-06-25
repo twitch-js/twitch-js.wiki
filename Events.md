@@ -25,8 +25,10 @@ Some events will only be fired if you are logged in. If you are not familiar wit
 - [Ping](#ping) - Received PING from server.
 - [Pong](#pong) - Sent a PING request ? PONG.
 - [R9kbeta](#r9kbeta) - Channel enabled or disabled R9K mode.
+- [Raid](#raid) - A raid occurred on a channel.
 - [Reconnect](#reconnect) - Trying to reconnect to server.
 - [Resub](#resub) - Username has [resubbed](https://blog.twitch.tv/shout-out-your-channel-loyalty-with-resub-notifications-547d20b6efa2#.oxd0lqrc7) on a channel.
+- [Ritual](#ritual) - Username is new to the stream.
 - [Roomstate](#roomstate) - The current state of the channel.
 - [Serverchange](#serverchange) - Channel is no longer located on this cluster.
 - [Slowmode](#slowmode) - Gives you the current state of the channel.
@@ -564,6 +566,23 @@ client.on("r9kbeta", function (channel, enabled) {
 });
 ~~~
 
+## Raid
+
+A [raid](https://help.twitch.tv/customer/portal/articles/2877820) occurred on a channel.
+
+**Parameters:**
+
+- `channel`: _String_ - Channel name
+- `raider`: _String_ - Channel raiding
+- `viewers`: _Integer_ - Number of viewers
+- `userstate`: _Object_ - Userstate
+
+~~~ javascript
+client.on('raid', function({ channel, raider, viewers, userstate }) {
+  // Do your stuff.
+});
+~~~
+
 ## Reconnect
 
 Trying to reconnect to server.
@@ -590,6 +609,23 @@ Username has [resubbed](https://blog.twitch.tv/shout-out-your-channel-loyalty-wi
 ~~~ javascript
 client.on("resub", function (channel, username, months, message, userstate, methods) {
     // Do your stuff.
+});
+~~~
+
+## Ritual
+
+A [ritual](https://twitter.com/twitch/status/921465514857201664?lang=en) has occurred in a channel, username is new to chat.
+
+**Parameters**:
+
+- `channel`: _String_ - Channel name
+- `username`: _String_ - Name of the new chatter.
+- `type`: _String_ - Type of ritual that has occurred. Currently, only `new_chatter` is given.
+- `userstate`: _Object_ - Userstate
+
+~~~ javascript
+client.on('ritual', function({ channel, username, type, userstate }) {
+  // Do your stuff.
 });
 ~~~
 
